@@ -124,9 +124,15 @@ const pedido = {
     total: compra.subtotal + envio - compra.descuento
 };
 
-const pedidos = JSON.parse(localStorage.getItem("pedidos-pokemon") || "[]");
-pedidos.push(pedido);
-localStorage.setItem("pedidos-pokemon", JSON.stringify(pedidos));
+try {
+    const pedidos = JSON.parse(localStorage.getItem("pedidos-pokemon") || "[]");
+    pedidos.push(pedido);
+    localStorage.setItem("pedidos-pokemon", JSON.stringify(pedidos));
+} catch (error) {
+    alert("No se pudo guardar el pedido.");
+    console.error(error);
+    return;
+}
 
 localStorage.removeItem("carrito-pokemon");
 sessionStorage.removeItem("checkout-pokemon");
