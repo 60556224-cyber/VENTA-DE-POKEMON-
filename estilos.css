@@ -94,7 +94,8 @@ header h1 {
 
 .item {
     background-color: #fff;
-    width: 250px;
+    width: 100%;
+    height: 100%;
     padding: 15px;
     border-radius: 10px;
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
@@ -159,7 +160,6 @@ footer a {
     }
 
     .contenedor-items {
-        display: grid;
         justify-content: stretch;
         width: 100%;
         grid-template-columns: repeat(2, minmax(0, 1fr));
