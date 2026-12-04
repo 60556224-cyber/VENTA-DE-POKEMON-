@@ -21,8 +21,6 @@ El sitio permite visualizar un catálogo de cartas Pokémon, agregar productos a
 
 
 El proyecto fue desarrollado utilizando únicamente:
-
-
 HTML5
 CSS3
 JavaScript puro
@@ -104,27 +102,20 @@ VENTA-DE-POKEMON/
 │
 ├── index.html
 
+├── checkout.html
+
 ├── estilos.css
 
-├── datos.js
+├── catalogo.js
 
 ├── carrito.js
 
-├── app.js
+├── checkout.js
 
-├── formulario.js
+├──productos.json
 
-│
-├── img/
+├── img/cartas/  (imágenes .webp)
     
-    │   ├── eevee.png
-    
-    │   ├── mew.png
-    
-    │   ├── alakazam.png
-    
-    │   └── pikachu.png
-
 │
 └── docs/
 
