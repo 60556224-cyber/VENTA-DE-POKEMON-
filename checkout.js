@@ -56,14 +56,14 @@ function mostrarResumen() {
     resumen.style.whiteSpace = "pre-line";
 
     resumen.textContent = compra.productos.map(p =>
-        `${p.nombre} x${p.cantidad} — ${(p.precio * p.cantidad).toFixed(2)}$`
+        `${p.nombre} x${p.cantidad} — S/ ${(p.precio * p.cantidad).toFixed(2)}`
     ).join("\n") +
 
-        `\n\nSubtotal: ${compra.subtotal.toFixed(2)}$` +
-        `\nIGV incluido (18%): ${compra.igv.toFixed(2)}$` +
-        `\nEnvío: ${envio.toFixed(2)}$` +
-        `\nDescuento: ${compra.descuento.toFixed(2)}$` +
-        `\nTotal: ${total.toFixed(2)}$`;
+        `\n\nSubtotal: S/ ${compra.subtotal.toFixed(2)}` +
+        `\nIGV incluido (18%): S/ ${compra.igv.toFixed(2)}` +
+        `\nEnvío: S/ ${envio.toFixed(2)}` +
+        `\nDescuento: S/ ${compra.descuento.toFixed(2)}` +
+        `\nTotal: S/ ${total.toFixed(2)}`;
 }
 
 
