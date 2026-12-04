@@ -18,7 +18,7 @@
 | 2/11 | LUIS FERNANDO HERMOZA HUANCA |          |              |
 | 6/11 | ANGELO PATRICK ROQUE VALENCIA |          |            |
 ## Dificultades encontradas
--la implementacion de json a la pagina web 
--la Vinculacion de HTML Y JSON
--
--
+- La implementación del JSON en la página web.
+- La vinculación entre el HTML y el JSON.
+- El cálculo del IGV: mostraba «incluido» pero se sumaba otra vez al total.
+
