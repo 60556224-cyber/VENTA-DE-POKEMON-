@@ -353,3 +353,38 @@ footer a {
         transition-duration: 0.01ms;
     }
 }
+/* Detalles de las cartas Pokémon */
+
+.detalle-carta {
+    width: 100%;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background: #f5f5f5;
+    color: #333;
+}
+
+.detalle-carta summary {
+    padding: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    text-align: center;
+}
+
+.informacion-carta {
+    padding: 12px;
+    text-align: left;
+    font-size: 14px;
+}
+
+.informacion-carta p {
+    margin: 6px 0;
+}
+
+.detalle-carta summary:hover {
+    background: #e4e4e4;
+}
+
+.detalle-carta summary:focus-visible {
+    outline: 2px solid #198754;
+}
