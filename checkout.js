@@ -48,7 +48,6 @@ function mostrarResumen() {
         ? 0 : compra.envio;
 
     const total = compra.subtotal
-        + compra.igv
         + envio
         - compra.descuento;
 
