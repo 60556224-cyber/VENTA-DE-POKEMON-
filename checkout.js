@@ -114,15 +114,26 @@ formulario.addEventListener("submit", evento => {
     }
 
     
-    localStorage.removeItem("carrito-pokemon");
-    sessionStorage.removeItem("checkout-pokemon");
+const numero = "PED-" + Date.now();
+const envio = document.getElementById("entrega").value === "recojo" ? 0 : compra.envio;
 
-    formulario.hidden = true;
+const pedido = {
+    ...compra,
+    numero,
+    envio,
+    total: compra.subtotal + envio - compra.descuento
+};
 
-    resultado.textContent =
-        "¡Gracias por tu compra! Pedido simulado confirmado.";
+const pedidos = JSON.parse(localStorage.getItem("pedidos-pokemon") || "[]");
+pedidos.push(pedido);
+localStorage.setItem("pedidos-pokemon", JSON.stringify(pedidos));
 
-    resultado.className = "alert alert-success";
+localStorage.removeItem("carrito-pokemon");
+sessionStorage.removeItem("checkout-pokemon");
+
+formulario.hidden = true;
+resultado.textContent = `¡Gracias por tu compra! Pedido ${numero} confirmado.`;
+resultado.className = "alert alert-success";
 
 });
 
