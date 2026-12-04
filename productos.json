@@ -3065,5 +3065,60 @@
       "idioma": "es",
       "fuente": "https://api.tcgdex.net/v2/es/cards/sv03.5-150"
     }
+  },
+  ,
+{
+  "id": 151,
+  "nombre": "Aurorus",
+  "categoria": "Agua",
+  "tipos": ["Agua"],
+  "precio": 25.00,
+  "stock": 1,
+  "imagen": "img/reales/151.jpg",
+  "datos_demo": false,
+  "carta": {
+    "id": "real-151",
+    "nombre": "Aurorus",
+    "conjunto": "Carta real",
+    "conjuntoId": "real",
+    "idioma": "en",
+    "fuente": "Fotografía propia"
   }
+},
+{
+  "id": 152,
+  "nombre": "Espurr",
+  "categoria": "Psíquico",
+  "tipos": ["Psíquico"],
+  "precio": 18.00,
+  "stock": 1,
+  "imagen": "img/reales/152.jpg",
+  "datos_demo": false,
+  "carta": {
+    "id": "real-152",
+    "nombre": "Espurr",
+    "conjunto": "Carta real",
+    "conjuntoId": "real",
+    "idioma": "en",
+    "fuente": "Fotografía propia"
+  }
+},
+{
+  "id": 153,
+  "nombre": "Tyrunt",
+  "categoria": "Lucha",
+  "tipos": ["Lucha"],
+  "precio": 22.00,
+  "stock": 1,
+  "imagen": "img/reales/153.jpg",
+  "datos_demo": false,
+  "carta": {
+    "id": "real-153",
+    "nombre": "Tyrunt",
+    "conjunto": "Carta real",
+    "conjuntoId": "real",
+    "idioma": "en",
+    "fuente": "Fotografía propia"
+  }
+}
 ]
