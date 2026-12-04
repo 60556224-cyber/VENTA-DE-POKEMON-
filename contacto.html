@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contacto · PokéCards Perú</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <nav class="navbar bg-dark" data-bs-theme="dark">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">⚡ PokéCards Perú</a>
+            <a class="btn btn-light btn-sm" href="index.html">Volver a la tienda</a>
+        </div>
+    </nav>
+
+    <main class="container py-4">
+        <h1 class="h3 mb-3">Contacto</h1>
+        <p>Escríbenos o llámanos al <strong>947393983</strong>.</p>
+
+        <form id="contacto">
+            <div class="mb-3">
+                <label for="nombre" class="form-label">Nombre</label>
+                <input id="nombre" class="form-control" required>
+            </div>
+
+            <div class="mb-3">
+                <label for="correo" class="form-label">Correo</label>
+                <input id="correo" type="email" class="form-control" required>
+            </div>
+
+            <div class="mb-3">
+                <label for="mensaje" class="form-label">Mensaje</label>
+                <textarea id="mensaje" class="form-control" rows="4" required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Enviar</button>
+        </form>
+
+        <div id="resultado" role="status" class="mt-3"></div>
+    </main>
+
+    <script>
+        const formulario = document.getElementById("contacto");
+        const resultado = document.getElementById("resultado");
+
+        formulario.addEventListener("submit", (evento) => {
+            evento.preventDefault();   // evita que la página se recargue
+            formulario.reset();        // limpia los campos
+            resultado.textContent = "¡Gracias! Recibimos tu mensaje (envío simulado).";
+            resultado.className = "alert alert-success mt-3";
+        });
+    </script>
+
+</body>
+</html>
