@@ -99,7 +99,7 @@
         }
         
         calcularIGV() {
-            return this.calcularSubtotal() * 0.18/118;
+            return this.calcularSubtotal() * 18/118;
         }
 
         calcularEnvio() {
