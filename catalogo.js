@@ -16,7 +16,7 @@ async function cargarProductos() {
                      alt="Carta de ${p.carta.nombre}"
                      class="img-item" loading="lazy">
 
-                <span class="precio-item">${p.precio.toFixed(2)}$</span>
+                <span class="precio-item">S/{p.precio.toFixed(2)}$</span>
 
                 <small class="stock-item">Stock: ${p.stock}</small>
 
