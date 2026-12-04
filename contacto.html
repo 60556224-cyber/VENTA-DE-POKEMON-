@@ -47,8 +47,8 @@
         const resultado = document.getElementById("resultado");
 
         formulario.addEventListener("submit", (evento) => {
-            evento.preventDefault();   // evita que la página se recargue
-            formulario.reset();        // limpia los campos
+            evento.preventDefault();  
+            formulario.reset();        
             resultado.textContent = "¡Gracias! Recibimos tu mensaje (envío simulado).";
             resultado.className = "alert alert-success mt-3";
         });
