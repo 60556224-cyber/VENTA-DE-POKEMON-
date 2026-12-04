@@ -99,7 +99,7 @@
         }
         
         calcularIGV() {
-            return this.calcularSubtotal() * 0.18;
+            return this.calcularSubtotal() * 0.18/118;
         }
 
         calcularEnvio() {
@@ -117,7 +117,6 @@
 
         calcularTotal(cupon = "") {
             return this.calcularSubtotal()
-                + this.calcularIGV()
                 + this.calcularEnvio()
                 - this.calcularDescuento(cupon);
         }
