@@ -1,5 +1,14 @@
 # Venta de Cartas Pokémon
 
+## Integrantes
+- Elmer Arias Quispe
+- Edik Benjamin Pachacute Cordova
+- Luis Fernando Hermoza Huanca
+- Angelo Patrick Roque Valencia
+
+## Sitio publicado
+
+
 
 ## Descripción
 
