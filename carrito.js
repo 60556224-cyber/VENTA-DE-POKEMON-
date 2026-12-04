@@ -141,7 +141,7 @@
     let cuponActual = "";
 
     function formatearPrecio(precio) {
-        return `${precio.toFixed(2)}$`;
+        return `S/ ${precio.toFixed(2)}`;
     }
 
     function crearBoton(texto, etiqueta, accion, nombre, clase = "") {
