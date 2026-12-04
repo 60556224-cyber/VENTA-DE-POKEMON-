@@ -219,7 +219,43 @@
             Pago simulado: el pedido no sale de tu navegador.
         </div>
     </footer>
+<!-- Cuadro de confirmación de pedido -->
+<div class="modal fade" id="modalPedido" tabindex="-1"
+     aria-labelledby="tituloPedido" aria-hidden="true">
 
+    <div class="modal-dialog modal-dialog-centered">
+
+        <div class="modal-content text-center p-4">
+
+            <div class="modal-body">
+
+                <div class="display-3 text-success mb-3">
+                    ✓
+                </div>
+
+                <h2 id="tituloPedido" class="text-success">
+                    ¡Compra exitosa!
+                </h2>
+
+                <p>Gracias por comprar en PokéCards Perú.</p>
+
+                <div class="bg-light rounded p-3 mb-3">
+                    <p class="mb-1">Número de pedido</p>
+
+                    <strong id="numeroPedido"></strong>
+                </div>
+
+                <p>Tu pedido ha sido registrado correctamente.</p>
+
+                <a href="index.html"
+                   class="btn btn-success w-100">
+                    Volver al catálogo
+                </a>
+
+            </div>
+        </div>
+    </div>
+</div>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
     <script src="checkout.js"></script>
 
