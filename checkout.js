@@ -138,8 +138,18 @@ localStorage.removeItem("carrito-pokemon");
 sessionStorage.removeItem("checkout-pokemon");
 
 formulario.hidden = true;
+
 resultado.textContent = `¡Gracias por tu compra! Pedido ${numero} confirmado.`;
 resultado.className = "alert alert-success";
+
+
+document.getElementById("numeroPedido").textContent = numero;
+
+const modalPedido = new bootstrap.Modal(
+    document.getElementById("modalPedido")
+);
+
+modalPedido.show();
 
 });
 
