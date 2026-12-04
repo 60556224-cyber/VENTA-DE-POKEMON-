@@ -7,7 +7,7 @@
       "Planta",
       "Veneno"
     ],
-    "precio": 17.5,
+    "precio": 60.85,
     "stock": 4,
     "imagen": "img/cartas/001.webp",
     "datos_demo": true,
@@ -28,7 +28,7 @@
       "Planta",
       "Veneno"
     ],
-    "precio": 24.5,
+    "precio": 85.19,
     "stock": 5,
     "imagen": "img/cartas/002.webp",
     "datos_demo": true,
@@ -49,7 +49,7 @@
       "Planta",
       "Veneno"
     ],
-    "precio": 31.5,
+    "precio": 109.53,
     "stock": 6,
     "imagen": "img/cartas/003.webp",
     "datos_demo": true,
@@ -69,7 +69,7 @@
     "tipos": [
       "Fuego"
     ],
-    "precio": 38.5,
+    "precio": 133.86,
     "stock": 7,
     "imagen": "img/cartas/004.webp",
     "datos_demo": true,
@@ -89,7 +89,7 @@
     "tipos": [
       "Fuego"
     ],
-    "precio": 45.5,
+    "precio": 158.2,
     "stock": 8,
     "imagen": "img/cartas/005.webp",
     "datos_demo": true,
@@ -110,7 +110,7 @@
       "Fuego",
       "Volador"
     ],
-    "precio": 52.5,
+    "precio": 182.54,
     "stock": 3,
     "imagen": "img/cartas/006.webp",
     "datos_demo": true,
@@ -130,7 +130,7 @@
     "tipos": [
       "Agua"
     ],
-    "precio": 59.5,
+    "precio": 206.88,
     "stock": 4,
     "imagen": "img/cartas/007.webp",
     "datos_demo": true,
@@ -150,7 +150,7 @@
     "tipos": [
       "Agua"
     ],
-    "precio": 66.5,
+    "precio": 231.22,
     "stock": 5,
     "imagen": "img/cartas/008.webp",
     "datos_demo": true,
@@ -170,7 +170,7 @@
     "tipos": [
       "Agua"
     ],
-    "precio": 73.5,
+    "precio": 255.56,
     "stock": 6,
     "imagen": "img/cartas/009.webp",
     "datos_demo": true,
@@ -190,7 +190,7 @@
     "tipos": [
       "Bicho"
     ],
-    "precio": 80.5,
+    "precio": 279.9,
     "stock": 7,
     "imagen": "img/cartas/010.webp",
     "datos_demo": true,
@@ -210,7 +210,7 @@
     "tipos": [
       "Bicho"
     ],
-    "precio": 87.5,
+    "precio": 304.24,
     "stock": 8,
     "imagen": "img/cartas/011.webp",
     "datos_demo": true,
@@ -231,7 +231,7 @@
       "Bicho",
       "Volador"
     ],
-    "precio": 94.5,
+    "precio": 328.58,
     "stock": 3,
     "imagen": "img/cartas/012.webp",
     "datos_demo": true,
@@ -252,7 +252,7 @@
       "Bicho",
       "Veneno"
     ],
-    "precio": 10.5,
+    "precio": 36.51,
     "stock": 0,
     "imagen": "img/cartas/013.webp",
     "datos_demo": true,
@@ -273,7 +273,7 @@
       "Bicho",
       "Veneno"
     ],
-    "precio": 17.5,
+    "precio": 60.85,
     "stock": 5,
     "imagen": "img/cartas/014.webp",
     "datos_demo": true,
@@ -294,7 +294,7 @@
       "Bicho",
       "Veneno"
     ],
-    "precio": 24.5,
+    "precio": 85.19,
     "stock": 6,
     "imagen": "img/cartas/015.webp",
     "datos_demo": true,
@@ -315,7 +315,7 @@
       "Normal",
       "Volador"
     ],
-    "precio": 31.5,
+    "precio": 109.53,
     "stock": 7,
     "imagen": "img/cartas/016.webp",
     "datos_demo": true,
@@ -336,7 +336,7 @@
       "Normal",
       "Volador"
     ],
-    "precio": 38.5,
+    "precio": 133.86,
     "stock": 8,
     "imagen": "img/cartas/017.webp",
     "datos_demo": true,
@@ -357,7 +357,7 @@
       "Normal",
       "Volador"
     ],
-    "precio": 45.5,
+    "precio": 158.2,
     "stock": 3,
     "imagen": "img/cartas/018.webp",
     "datos_demo": true,
@@ -377,7 +377,7 @@
     "tipos": [
       "Normal"
     ],
-    "precio": 52.5,
+    "precio": 182.54,
     "stock": 4,
     "imagen": "img/cartas/019.webp",
     "datos_demo": true,
@@ -397,7 +397,7 @@
     "tipos": [
       "Normal"
     ],
-    "precio": 59.5,
+    "precio": 206.88,
     "stock": 5,
     "imagen": "img/cartas/020.webp",
     "datos_demo": true,
@@ -418,7 +418,7 @@
       "Normal",
       "Volador"
     ],
-    "precio": 66.5,
+    "precio": 231.22,
     "stock": 6,
     "imagen": "img/cartas/021.webp",
     "datos_demo": true,
@@ -439,7 +439,7 @@
       "Normal",
       "Volador"
     ],
-    "precio": 73.5,
+    "precio": 255.56,
     "stock": 7,
     "imagen": "img/cartas/022.webp",
     "datos_demo": true,
@@ -459,7 +459,7 @@
     "tipos": [
       "Veneno"
     ],
-    "precio": 80.5,
+    "precio": 279.9,
     "stock": 8,
     "imagen": "img/cartas/023.webp",
     "datos_demo": true,
@@ -479,7 +479,7 @@
     "tipos": [
       "Veneno"
     ],
-    "precio": 87.5,
+    "precio": 304.24,
     "stock": 3,
     "imagen": "img/cartas/024.webp",
     "datos_demo": true,
@@ -499,7 +499,7 @@
     "tipos": [
       "Eléctrico"
     ],
-    "precio": 100,
+    "precio": 347.7,
     "stock": 4,
     "imagen": "img/cartas/025.webp",
     "datos_demo": true,
@@ -519,7 +519,7 @@
     "tipos": [
       "Eléctrico"
     ],
-    "precio": 10.5,
+    "precio": 36.51,
     "stock": 0,
     "imagen": "img/cartas/026.webp",
     "datos_demo": true,
@@ -539,7 +539,7 @@
     "tipos": [
       "Tierra"
     ],
-    "precio": 17.5,
+    "precio": 60.85,
     "stock": 6,
     "imagen": "img/cartas/027.webp",
     "datos_demo": true,
@@ -559,7 +559,7 @@
     "tipos": [
       "Tierra"
     ],
-    "precio": 24.5,
+    "precio": 85.19,
     "stock": 7,
     "imagen": "img/cartas/028.webp",
     "datos_demo": true,
@@ -579,7 +579,7 @@
     "tipos": [
       "Veneno"
     ],
-    "precio": 31.5,
+    "precio": 109.53,
     "stock": 8,
     "imagen": "img/cartas/029.webp",
     "datos_demo": true,
@@ -599,7 +599,7 @@
     "tipos": [
       "Veneno"
     ],
-    "precio": 38.5,
+    "precio": 133.86,
     "stock": 3,
     "imagen": "img/cartas/030.webp",
     "datos_demo": true,
@@ -620,7 +620,7 @@
       "Veneno",
       "Tierra"
     ],
-    "precio": 45.5,
+    "precio": 158.2,
     "stock": 4,
     "imagen": "img/cartas/031.webp",
     "datos_demo": true,
@@ -640,7 +640,7 @@
     "tipos": [
       "Veneno"
     ],
-    "precio": 52.5,
+    "precio": 182.54,
     "stock": 5,
     "imagen": "img/cartas/032.webp",
     "datos_demo": true,
@@ -660,7 +660,7 @@
     "tipos": [
       "Veneno"
     ],
-    "precio": 59.5,
+    "precio": 206.88,
     "stock": 6,
     "imagen": "img/cartas/033.webp",
     "datos_demo": true,
@@ -681,7 +681,7 @@
       "Veneno",
       "Tierra"
     ],
-    "precio": 66.5,
+    "precio": 231.22,
     "stock": 7,
     "imagen": "img/cartas/034.webp",
     "datos_demo": true,
@@ -701,7 +701,7 @@
     "tipos": [
       "Hada"
     ],
-    "precio": 73.5,
+    "precio": 255.56,
     "stock": 8,
     "imagen": "img/cartas/035.webp",
     "datos_demo": true,
@@ -721,7 +721,7 @@
     "tipos": [
       "Hada"
     ],
-    "precio": 80.5,
+    "precio": 279.9,
     "stock": 3,
     "imagen": "img/cartas/036.webp",
     "datos_demo": true,
@@ -741,7 +741,7 @@
     "tipos": [
       "Fuego"
     ],
-    "precio": 87.5,
+    "precio": 304.24,
     "stock": 4,
     "imagen": "img/cartas/037.webp",
     "datos_demo": true,
@@ -761,7 +761,7 @@
     "tipos": [
       "Fuego"
     ],
-    "precio": 94.5,
+    "precio": 328.58,
     "stock": 5,
     "imagen": "img/cartas/038.webp",
     "datos_demo": true,
@@ -782,7 +782,7 @@
       "Normal",
       "Hada"
     ],
-    "precio": 10.5,
+    "precio": 36.51,
     "stock": 0,
     "imagen": "img/cartas/039.webp",
     "datos_demo": true,
@@ -803,7 +803,7 @@
       "Normal",
       "Hada"
     ],
-    "precio": 17.5,
+    "precio": 60.85,
     "stock": 7,
     "imagen": "img/cartas/040.webp",
     "datos_demo": true,
@@ -824,7 +824,7 @@
       "Veneno",
       "Volador"
     ],
-    "precio": 24.5,
+    "precio": 85.19,
     "stock": 8,
     "imagen": "img/cartas/041.webp",
     "datos_demo": true,
@@ -845,7 +845,7 @@
       "Veneno",
       "Volador"
     ],
-    "precio": 31.5,
+    "precio": 109.53,
     "stock": 3,
     "imagen": "img/cartas/042.webp",
     "datos_demo": true,
@@ -866,7 +866,7 @@
       "Planta",
       "Veneno"
     ],
-    "precio": 38.5,
+    "precio": 133.86,
     "stock": 4,
     "imagen": "img/cartas/043.webp",
     "datos_demo": true,
@@ -887,7 +887,7 @@
       "Planta",
       "Veneno"
     ],
-    "precio": 45.5,
+    "precio": 158.2,
     "stock": 5,
     "imagen": "img/cartas/044.webp",
     "datos_demo": true,
@@ -908,7 +908,7 @@
       "Planta",
       "Veneno"
     ],
-    "precio": 52.5,
+    "precio": 182.54,
     "stock": 6,
     "imagen": "img/cartas/045.webp",
     "datos_demo": true,
@@ -929,7 +929,7 @@
       "Bicho",
       "Planta"
     ],
-    "precio": 59.5,
+    "precio": 206.88,
     "stock": 7,
     "imagen": "img/cartas/046.webp",
     "datos_demo": true,
@@ -950,7 +950,7 @@
       "Bicho",
       "Planta"
     ],
-    "precio": 66.5,
+    "precio": 231.22,
     "stock": 8,
     "imagen": "img/cartas/047.webp",
     "datos_demo": true,
@@ -971,7 +971,7 @@
       "Bicho",
       "Veneno"
     ],
-    "precio": 73.5,
+    "precio": 255.56,
     "stock": 3,
     "imagen": "img/cartas/048.webp",
     "datos_demo": true,
@@ -992,7 +992,7 @@
       "Bicho",
       "Veneno"
     ],
-    "precio": 80.5,
+    "precio": 279.9,
     "stock": 4,
     "imagen": "img/cartas/049.webp",
     "datos_demo": true,
@@ -1012,7 +1012,7 @@
     "tipos": [
       "Tierra"
     ],
-    "precio": 87.5,
+    "precio": 304.24,
     "stock": 5,
     "imagen": "img/cartas/050.webp",
     "datos_demo": true,
@@ -1032,7 +1032,7 @@
     "tipos": [
       "Tierra"
     ],
-    "precio": 94.5,
+    "precio": 328.58,
     "stock": 6,
     "imagen": "img/cartas/051.webp",
     "datos_demo": true,
@@ -1052,7 +1052,7 @@
     "tipos": [
       "Normal"
     ],
-    "precio": 10.5,
+    "precio": 36.51,
     "stock": 0,
     "imagen": "img/cartas/052.webp",
     "datos_demo": true,
@@ -1072,7 +1072,7 @@
     "tipos": [
       "Normal"
     ],
-    "precio": 17.5,
+    "precio": 60.85,
     "stock": 8,
     "imagen": "img/cartas/053.webp",
     "datos_demo": true,
@@ -1092,7 +1092,7 @@
     "tipos": [
       "Agua"
     ],
-    "precio": 24.5,
+    "precio": 85.19,
     "stock": 3,
     "imagen": "img/cartas/054.webp",
     "datos_demo": true,
@@ -1112,7 +1112,7 @@
     "tipos": [
       "Agua"
     ],
-    "precio": 31.5,
+    "precio": 109.53,
     "stock": 4,
     "imagen": "img/cartas/055.webp",
     "datos_demo": true,
@@ -1132,7 +1132,7 @@
     "tipos": [
       "Lucha"
     ],
-    "precio": 38.5,
+    "precio": 133.86,
     "stock": 5,
     "imagen": "img/cartas/056.webp",
     "datos_demo": true,
@@ -1152,7 +1152,7 @@
     "tipos": [
       "Lucha"
     ],
-    "precio": 45.5,
+    "precio": 158.2,
     "stock": 6,
     "imagen": "img/cartas/057.webp",
     "datos_demo": true,
@@ -1172,7 +1172,7 @@
     "tipos": [
       "Fuego"
     ],
-    "precio": 52.5,
+    "precio": 182.54,
     "stock": 7,
     "imagen": "img/cartas/058.webp",
     "datos_demo": true,
@@ -1192,7 +1192,7 @@
     "tipos": [
       "Fuego"
     ],
-    "precio": 59.5,
+    "precio": 206.88,
     "stock": 8,
     "imagen": "img/cartas/059.webp",
     "datos_demo": true,
@@ -1212,7 +1212,7 @@
     "tipos": [
       "Agua"
     ],
-    "precio": 66.5,
+    "precio": 231.22,
     "stock": 3,
     "imagen": "img/cartas/060.webp",
     "datos_demo": true,
@@ -1232,7 +1232,7 @@
     "tipos": [
       "Agua"
     ],
-    "precio": 73.5,
+    "precio": 255.56,
     "stock": 4,
     "imagen": "img/cartas/061.webp",
     "datos_demo": true,
@@ -1253,7 +1253,7 @@
       "Agua",
       "Lucha"
     ],
-    "precio": 80.5,
+    "precio": 279.9,
     "stock": 5,
     "imagen": "img/cartas/062.webp",
     "datos_demo": true,
@@ -1273,7 +1273,7 @@
     "tipos": [
       "Psíquico"
     ],
-    "precio": 87.5,
+    "precio": 304.24,
     "stock": 6,
     "imagen": "img/cartas/063.webp",
     "datos_demo": true,
@@ -1293,7 +1293,7 @@
     "tipos": [
       "Psíquico"
     ],
-    "precio": 94.5,
+    "precio": 328.58,
     "stock": 7,
     "imagen": "img/cartas/064.webp",
     "datos_demo": true,
@@ -1313,7 +1313,7 @@
     "tipos": [
       "Psíquico"
     ],
-    "precio": 35,
+    "precio": 121.7,
     "stock": 0,
     "imagen": "img/cartas/065.webp",
     "datos_demo": true,
@@ -1333,7 +1333,7 @@
     "tipos": [
       "Lucha"
     ],
-    "precio": 17.5,
+    "precio": 60.85,
     "stock": 3,
     "imagen": "img/cartas/066.webp",
     "datos_demo": true,
@@ -1353,7 +1353,7 @@
     "tipos": [
       "Lucha"
     ],
-    "precio": 24.5,
+    "precio": 85.19,
     "stock": 4,
     "imagen": "img/cartas/067.webp",
     "datos_demo": true,
@@ -1373,7 +1373,7 @@
     "tipos": [
       "Lucha"
     ],
-    "precio": 31.5,
+    "precio": 109.53,
     "stock": 5,
     "imagen": "img/cartas/068.webp",
     "datos_demo": true,
@@ -1394,7 +1394,7 @@
       "Planta",
       "Veneno"
     ],
-    "precio": 38.5,
+    "precio": 133.86,
     "stock": 6,
     "imagen": "img/cartas/069.webp",
     "datos_demo": true,
@@ -1415,7 +1415,7 @@
       "Planta",
       "Veneno"
     ],
-    "precio": 45.5,
+    "precio": 158.2,
     "stock": 7,
     "imagen": "img/cartas/070.webp",
     "datos_demo": true,
@@ -1436,7 +1436,7 @@
       "Planta",
       "Veneno"
     ],
-    "precio": 52.5,
+    "precio": 182.54,
     "stock": 8,
     "imagen": "img/cartas/071.webp",
     "datos_demo": true,
@@ -1457,7 +1457,7 @@
       "Agua",
       "Veneno"
     ],
-    "precio": 59.5,
+    "precio": 206.88,
     "stock": 3,
     "imagen": "img/cartas/072.webp",
     "datos_demo": true,
@@ -1478,7 +1478,7 @@
       "Agua",
       "Veneno"
     ],
-    "precio": 66.5,
+    "precio": 231.22,
     "stock": 4,
     "imagen": "img/cartas/073.webp",
     "datos_demo": true,
@@ -1499,7 +1499,7 @@
       "Roca",
       "Tierra"
     ],
-    "precio": 73.5,
+    "precio": 255.56,
     "stock": 5,
     "imagen": "img/cartas/074.webp",
     "datos_demo": true,
@@ -1520,7 +1520,7 @@
       "Roca",
       "Tierra"
     ],
-    "precio": 80.5,
+    "precio": 279.9,
     "stock": 6,
     "imagen": "img/cartas/075.webp",
     "datos_demo": true,
@@ -1541,7 +1541,7 @@
       "Roca",
       "Tierra"
     ],
-    "precio": 87.5,
+    "precio": 304.24,
     "stock": 7,
     "imagen": "img/cartas/076.webp",
     "datos_demo": true,
@@ -1561,7 +1561,7 @@
     "tipos": [
       "Fuego"
     ],
-    "precio": 94.5,
+    "precio": 328.58,
     "stock": 8,
     "imagen": "img/cartas/077.webp",
     "datos_demo": true,
@@ -1581,7 +1581,7 @@
     "tipos": [
       "Fuego"
     ],
-    "precio": 10.5,
+    "precio": 36.51,
     "stock": 0,
     "imagen": "img/cartas/078.webp",
     "datos_demo": true,
@@ -1602,7 +1602,7 @@
       "Agua",
       "Psíquico"
     ],
-    "precio": 17.5,
+    "precio": 60.85,
     "stock": 4,
     "imagen": "img/cartas/079.webp",
     "datos_demo": true,
@@ -1623,7 +1623,7 @@
       "Agua",
       "Psíquico"
     ],
-    "precio": 24.5,
+    "precio": 85.19,
     "stock": 5,
     "imagen": "img/cartas/080.webp",
     "datos_demo": true,
@@ -1644,7 +1644,7 @@
       "Eléctrico",
       "Acero"
     ],
-    "precio": 31.5,
+    "precio": 109.53,
     "stock": 6,
     "imagen": "img/cartas/081.webp",
     "datos_demo": true,
@@ -1665,7 +1665,7 @@
       "Eléctrico",
       "Acero"
     ],
-    "precio": 38.5,
+    "precio": 133.86,
     "stock": 7,
     "imagen": "img/cartas/082.webp",
     "datos_demo": true,
@@ -1686,7 +1686,7 @@
       "Normal",
       "Volador"
     ],
-    "precio": 45.5,
+    "precio": 158.2,
     "stock": 8,
     "imagen": "img/cartas/083.webp",
     "datos_demo": true,
@@ -1707,7 +1707,7 @@
       "Normal",
       "Volador"
     ],
-    "precio": 52.5,
+    "precio": 182.54,
     "stock": 3,
     "imagen": "img/cartas/084.webp",
     "datos_demo": true,
@@ -1728,7 +1728,7 @@
       "Normal",
       "Volador"
     ],
-    "precio": 59.5,
+    "precio": 206.88,
     "stock": 4,
     "imagen": "img/cartas/085.webp",
     "datos_demo": true,
@@ -1748,7 +1748,7 @@
     "tipos": [
       "Agua"
     ],
-    "precio": 66.5,
+    "precio": 231.22,
     "stock": 5,
     "imagen": "img/cartas/086.webp",
     "datos_demo": true,
@@ -1769,7 +1769,7 @@
       "Agua",
       "Hielo"
     ],
-    "precio": 73.5,
+    "precio": 255.56,
     "stock": 6,
     "imagen": "img/cartas/087.webp",
     "datos_demo": true,
@@ -1789,7 +1789,7 @@
     "tipos": [
       "Veneno"
     ],
-    "precio": 80.5,
+    "precio": 279.9,
     "stock": 7,
     "imagen": "img/cartas/088.webp",
     "datos_demo": true,
@@ -1809,7 +1809,7 @@
     "tipos": [
       "Veneno"
     ],
-    "precio": 87.5,
+    "precio": 304.24,
     "stock": 8,
     "imagen": "img/cartas/089.webp",
     "datos_demo": true,
@@ -1829,7 +1829,7 @@
     "tipos": [
       "Agua"
     ],
-    "precio": 94.5,
+    "precio": 328.58,
     "stock": 3,
     "imagen": "img/cartas/090.webp",
     "datos_demo": true,
@@ -1850,7 +1850,7 @@
       "Agua",
       "Hielo"
     ],
-    "precio": 10.5,
+    "precio": 36.51,
     "stock": 0,
     "imagen": "img/cartas/091.webp",
     "datos_demo": true,
@@ -1871,7 +1871,7 @@
       "Fantasma",
       "Veneno"
     ],
-    "precio": 17.5,
+    "precio": 60.85,
     "stock": 5,
     "imagen": "img/cartas/092.webp",
     "datos_demo": true,
@@ -1892,7 +1892,7 @@
       "Fantasma",
       "Veneno"
     ],
-    "precio": 24.5,
+    "precio": 85.19,
     "stock": 6,
     "imagen": "img/cartas/093.webp",
     "datos_demo": true,
@@ -1913,7 +1913,7 @@
       "Fantasma",
       "Veneno"
     ],
-    "precio": 31.5,
+    "precio": 109.53,
     "stock": 7,
     "imagen": "img/cartas/094.webp",
     "datos_demo": true,
@@ -1934,7 +1934,7 @@
       "Roca",
       "Tierra"
     ],
-    "precio": 38.5,
+    "precio": 133.86,
     "stock": 8,
     "imagen": "img/cartas/095.webp",
     "datos_demo": true,
@@ -1954,7 +1954,7 @@
     "tipos": [
       "Psíquico"
     ],
-    "precio": 45.5,
+    "precio": 158.2,
     "stock": 3,
     "imagen": "img/cartas/096.webp",
     "datos_demo": true,
@@ -1974,7 +1974,7 @@
     "tipos": [
       "Psíquico"
     ],
-    "precio": 52.5,
+    "precio": 182.54,
     "stock": 4,
     "imagen": "img/cartas/097.webp",
     "datos_demo": true,
@@ -1994,7 +1994,7 @@
     "tipos": [
       "Agua"
     ],
-    "precio": 59.5,
+    "precio": 206.88,
     "stock": 5,
     "imagen": "img/cartas/098.webp",
     "datos_demo": true,
@@ -2014,7 +2014,7 @@
     "tipos": [
       "Agua"
     ],
-    "precio": 66.5,
+    "precio": 231.22,
     "stock": 6,
     "imagen": "img/cartas/099.webp",
     "datos_demo": true,
@@ -2034,7 +2034,7 @@
     "tipos": [
       "Eléctrico"
     ],
-    "precio": 73.5,
+    "precio": 255.56,
     "stock": 7,
     "imagen": "img/cartas/100.webp",
     "datos_demo": true,
@@ -2054,7 +2054,7 @@
     "tipos": [
       "Eléctrico"
     ],
-    "precio": 80.5,
+    "precio": 279.9,
     "stock": 8,
     "imagen": "img/cartas/101.webp",
     "datos_demo": true,
@@ -2075,7 +2075,7 @@
       "Planta",
       "Psíquico"
     ],
-    "precio": 87.5,
+    "precio": 304.24,
     "stock": 3,
     "imagen": "img/cartas/102.webp",
     "datos_demo": true,
@@ -2096,7 +2096,7 @@
       "Planta",
       "Psíquico"
     ],
-    "precio": 94.5,
+    "precio": 328.58,
     "stock": 4,
     "imagen": "img/cartas/103.webp",
     "datos_demo": true,
@@ -2116,7 +2116,7 @@
     "tipos": [
       "Tierra"
     ],
-    "precio": 10.5,
+    "precio": 36.51,
     "stock": 0,
     "imagen": "img/cartas/104.webp",
     "datos_demo": true,
@@ -2136,7 +2136,7 @@
     "tipos": [
       "Tierra"
     ],
-    "precio": 17.5,
+    "precio": 60.85,
     "stock": 6,
     "imagen": "img/cartas/105.webp",
     "datos_demo": true,
@@ -2156,7 +2156,7 @@
     "tipos": [
       "Lucha"
     ],
-    "precio": 24.5,
+    "precio": 85.19,
     "stock": 7,
     "imagen": "img/cartas/106.webp",
     "datos_demo": true,
@@ -2176,7 +2176,7 @@
     "tipos": [
       "Lucha"
     ],
-    "precio": 31.5,
+    "precio": 109.53,
     "stock": 8,
     "imagen": "img/cartas/107.webp",
     "datos_demo": true,
@@ -2196,7 +2196,7 @@
     "tipos": [
       "Normal"
     ],
-    "precio": 38.5,
+    "precio": 133.86,
     "stock": 3,
     "imagen": "img/cartas/108.webp",
     "datos_demo": true,
@@ -2216,7 +2216,7 @@
     "tipos": [
       "Veneno"
     ],
-    "precio": 45.5,
+    "precio": 158.2,
     "stock": 4,
     "imagen": "img/cartas/109.webp",
     "datos_demo": true,
@@ -2236,7 +2236,7 @@
     "tipos": [
       "Veneno"
     ],
-    "precio": 52.5,
+    "precio": 182.54,
     "stock": 5,
     "imagen": "img/cartas/110.webp",
     "datos_demo": true,
@@ -2257,7 +2257,7 @@
       "Tierra",
       "Roca"
     ],
-    "precio": 59.5,
+    "precio": 206.88,
     "stock": 6,
     "imagen": "img/cartas/111.webp",
     "datos_demo": true,
@@ -2278,7 +2278,7 @@
       "Tierra",
       "Roca"
     ],
-    "precio": 66.5,
+    "precio": 231.22,
     "stock": 7,
     "imagen": "img/cartas/112.webp",
     "datos_demo": true,
@@ -2298,7 +2298,7 @@
     "tipos": [
       "Normal"
     ],
-    "precio": 73.5,
+    "precio": 255.56,
     "stock": 8,
     "imagen": "img/cartas/113.webp",
     "datos_demo": true,
@@ -2318,7 +2318,7 @@
     "tipos": [
       "Planta"
     ],
-    "precio": 80.5,
+    "precio": 279.9,
     "stock": 3,
     "imagen": "img/cartas/114.webp",
     "datos_demo": true,
@@ -2338,7 +2338,7 @@
     "tipos": [
       "Normal"
     ],
-    "precio": 87.5,
+    "precio": 304.24,
     "stock": 4,
     "imagen": "img/cartas/115.webp",
     "datos_demo": true,
@@ -2358,7 +2358,7 @@
     "tipos": [
       "Agua"
     ],
-    "precio": 94.5,
+    "precio": 328.58,
     "stock": 5,
     "imagen": "img/cartas/116.webp",
     "datos_demo": true,
@@ -2378,7 +2378,7 @@
     "tipos": [
       "Agua"
     ],
-    "precio": 10.5,
+    "precio": 36.51,
     "stock": 0,
     "imagen": "img/cartas/117.webp",
     "datos_demo": true,
@@ -2398,7 +2398,7 @@
     "tipos": [
       "Agua"
     ],
-    "precio": 17.5,
+    "precio": 60.85,
     "stock": 7,
     "imagen": "img/cartas/118.webp",
     "datos_demo": true,
@@ -2418,7 +2418,7 @@
     "tipos": [
       "Agua"
     ],
-    "precio": 24.5,
+    "precio": 85.19,
     "stock": 8,
     "imagen": "img/cartas/119.webp",
     "datos_demo": true,
@@ -2438,7 +2438,7 @@
     "tipos": [
       "Agua"
     ],
-    "precio": 31.5,
+    "precio": 109.53,
     "stock": 3,
     "imagen": "img/cartas/120.webp",
     "datos_demo": true,
@@ -2459,7 +2459,7 @@
       "Agua",
       "Psíquico"
     ],
-    "precio": 38.5,
+    "precio": 133.86,
     "stock": 4,
     "imagen": "img/cartas/121.webp",
     "datos_demo": true,
@@ -2480,7 +2480,7 @@
       "Psíquico",
       "Hada"
     ],
-    "precio": 45.5,
+    "precio": 158.2,
     "stock": 5,
     "imagen": "img/cartas/122.webp",
     "datos_demo": true,
@@ -2501,7 +2501,7 @@
       "Bicho",
       "Volador"
     ],
-    "precio": 52.5,
+    "precio": 182.54,
     "stock": 6,
     "imagen": "img/cartas/123.webp",
     "datos_demo": true,
@@ -2522,7 +2522,7 @@
       "Hielo",
       "Psíquico"
     ],
-    "precio": 59.5,
+    "precio": 206.88,
     "stock": 7,
     "imagen": "img/cartas/124.webp",
     "datos_demo": true,
@@ -2542,7 +2542,7 @@
     "tipos": [
       "Eléctrico"
     ],
-    "precio": 66.5,
+    "precio": 231.22,
     "stock": 8,
     "imagen": "img/cartas/125.webp",
     "datos_demo": true,
@@ -2562,7 +2562,7 @@
     "tipos": [
       "Fuego"
     ],
-    "precio": 73.5,
+    "precio": 255.56,
     "stock": 3,
     "imagen": "img/cartas/126.webp",
     "datos_demo": true,
@@ -2582,7 +2582,7 @@
     "tipos": [
       "Bicho"
     ],
-    "precio": 80.5,
+    "precio": 279.9,
     "stock": 4,
     "imagen": "img/cartas/127.webp",
     "datos_demo": true,
@@ -2602,7 +2602,7 @@
     "tipos": [
       "Normal"
     ],
-    "precio": 87.5,
+    "precio": 304.24,
     "stock": 5,
     "imagen": "img/cartas/128.webp",
     "datos_demo": true,
@@ -2622,7 +2622,7 @@
     "tipos": [
       "Agua"
     ],
-    "precio": 94.5,
+    "precio": 328.58,
     "stock": 6,
     "imagen": "img/cartas/129.webp",
     "datos_demo": true,
@@ -2643,7 +2643,7 @@
       "Agua",
       "Volador"
     ],
-    "precio": 10.5,
+    "precio": 36.51,
     "stock": 0,
     "imagen": "img/cartas/130.webp",
     "datos_demo": true,
@@ -2664,7 +2664,7 @@
       "Agua",
       "Hielo"
     ],
-    "precio": 17.5,
+    "precio": 60.85,
     "stock": 8,
     "imagen": "img/cartas/131.webp",
     "datos_demo": true,
@@ -2684,7 +2684,7 @@
     "tipos": [
       "Normal"
     ],
-    "precio": 24.5,
+    "precio": 85.19,
     "stock": 3,
     "imagen": "img/cartas/132.webp",
     "datos_demo": true,
@@ -2704,7 +2704,7 @@
     "tipos": [
       "Normal"
     ],
-    "precio": 50,
+    "precio": 173.85,
     "stock": 4,
     "imagen": "img/cartas/133.webp",
     "datos_demo": true,
@@ -2724,7 +2724,7 @@
     "tipos": [
       "Agua"
     ],
-    "precio": 38.5,
+    "precio": 133.86,
     "stock": 5,
     "imagen": "img/cartas/134.webp",
     "datos_demo": true,
@@ -2744,7 +2744,7 @@
     "tipos": [
       "Eléctrico"
     ],
-    "precio": 45.5,
+    "precio": 158.2,
     "stock": 6,
     "imagen": "img/cartas/135.webp",
     "datos_demo": true,
@@ -2764,7 +2764,7 @@
     "tipos": [
       "Fuego"
     ],
-    "precio": 52.5,
+    "precio": 182.54,
     "stock": 7,
     "imagen": "img/cartas/136.webp",
     "datos_demo": true,
@@ -2784,7 +2784,7 @@
     "tipos": [
       "Normal"
     ],
-    "precio": 59.5,
+    "precio": 206.88,
     "stock": 8,
     "imagen": "img/cartas/137.webp",
     "datos_demo": true,
@@ -2805,7 +2805,7 @@
       "Roca",
       "Agua"
     ],
-    "precio": 66.5,
+    "precio": 231.22,
     "stock": 3,
     "imagen": "img/cartas/138.webp",
     "datos_demo": true,
@@ -2826,7 +2826,7 @@
       "Roca",
       "Agua"
     ],
-    "precio": 73.5,
+    "precio": 255.56,
     "stock": 4,
     "imagen": "img/cartas/139.webp",
     "datos_demo": true,
@@ -2847,7 +2847,7 @@
       "Roca",
       "Agua"
     ],
-    "precio": 80.5,
+    "precio": 279.9,
     "stock": 5,
     "imagen": "img/cartas/140.webp",
     "datos_demo": true,
@@ -2868,7 +2868,7 @@
       "Roca",
       "Agua"
     ],
-    "precio": 87.5,
+    "precio": 304.24,
     "stock": 6,
     "imagen": "img/cartas/141.webp",
     "datos_demo": true,
@@ -2889,7 +2889,7 @@
       "Roca",
       "Volador"
     ],
-    "precio": 94.5,
+    "precio": 328.58,
     "stock": 7,
     "imagen": "img/cartas/142.webp",
     "datos_demo": true,
@@ -2909,7 +2909,7 @@
     "tipos": [
       "Normal"
     ],
-    "precio": 10.5,
+    "precio": 36.51,
     "stock": 0,
     "imagen": "img/cartas/143.webp",
     "datos_demo": true,
@@ -2930,7 +2930,7 @@
       "Hielo",
       "Volador"
     ],
-    "precio": 17.5,
+    "precio": 60.85,
     "stock": 3,
     "imagen": "img/cartas/144.webp",
     "datos_demo": true,
@@ -2951,7 +2951,7 @@
       "Eléctrico",
       "Volador"
     ],
-    "precio": 24.5,
+    "precio": 85.19,
     "stock": 4,
     "imagen": "img/cartas/145.webp",
     "datos_demo": true,
@@ -2972,7 +2972,7 @@
       "Fuego",
       "Volador"
     ],
-    "precio": 31.5,
+    "precio": 109.53,
     "stock": 5,
     "imagen": "img/cartas/146.webp",
     "datos_demo": true,
@@ -2992,7 +2992,7 @@
     "tipos": [
       "Dragón"
     ],
-    "precio": 38.5,
+    "precio": 133.86,
     "stock": 6,
     "imagen": "img/cartas/147.webp",
     "datos_demo": true,
@@ -3012,7 +3012,7 @@
     "tipos": [
       "Dragón"
     ],
-    "precio": 45.5,
+    "precio": 158.2,
     "stock": 7,
     "imagen": "img/cartas/148.webp",
     "datos_demo": true,
@@ -3033,7 +3033,7 @@
       "Dragón",
       "Volador"
     ],
-    "precio": 52.5,
+    "precio": 182.54,
     "stock": 8,
     "imagen": "img/cartas/149.webp",
     "datos_demo": true,
@@ -3053,7 +3053,7 @@
     "tipos": [
       "Psíquico"
     ],
-    "precio": 59.5,
+    "precio": 206.88,
     "stock": 3,
     "imagen": "img/cartas/150.webp",
     "datos_demo": true,
