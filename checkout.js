@@ -60,7 +60,7 @@ function mostrarResumen() {
     ).join("\n") +
 
         `\n\nSubtotal: ${compra.subtotal.toFixed(2)}$` +
-        `\nIGV (18%): ${compra.igv.toFixed(2)}$` +
+        `\nIGV incluido (18%): ${compra.igv.toFixed(2)}$` +
         `\nEnvío: ${envio.toFixed(2)}$` +
         `\nDescuento: ${compra.descuento.toFixed(2)}$` +
         `\nTotal: ${total.toFixed(2)}$`;
