@@ -3074,7 +3074,7 @@
   "tipos": ["Agua"],
   "precio": 25.00,
   "stock": 1,
-  "imagen": "img/reales/151.jpg",
+  "imagen": "img/reales/151.jpeg",
   "datos_demo": false,
   "carta": {
     "id": "real-151",
@@ -3092,7 +3092,7 @@
   "tipos": ["Psíquico"],
   "precio": 18.00,
   "stock": 1,
-  "imagen": "img/reales/152.jpg",
+  "imagen": "img/reales/152.jpeg",
   "datos_demo": false,
   "carta": {
     "id": "real-152",
@@ -3110,7 +3110,7 @@
   "tipos": ["Lucha"],
   "precio": 22.00,
   "stock": 1,
-  "imagen": "img/reales/153.jpg",
+  "imagen": "img/reales/153.jpeg",
   "datos_demo": false,
   "carta": {
     "id": "real-153",
