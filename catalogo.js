@@ -19,6 +19,19 @@ async function cargarProductos() {
                 <span class="precio-item">S/ ${p.precio.toFixed(2)}</span>
 
                 <small class="stock-item">Stock: ${p.stock}</small>
+                <details class="detalle-carta">
+                    <summary>Ver detalles</summary>
+
+                    <div class="informacion-carta">
+                        <p><strong>Pokémon:</strong> ${p.carta.nombre}</p>
+                        <p><strong>Categoría:</strong> ${p.categoria}</p>
+                        <p><strong>Tipo:</strong> ${p.tipos.join(", ")}</p>
+                        <p><strong>Colección:</strong> ${p.carta.conjunto}</p>
+                        <p><strong>Idioma:</strong> ${p.carta.idioma === "es" ? "Español" : "Inglés"}</p>
+                        <p><strong>Precio:</strong> S/ ${p.precio.toFixed(2)}</p>
+                        <p><strong>Stock:</strong> ${p.stock}</p>
+                    </div>
+            </details>
 
                 <button class="boton-item" type="button"
                         data-agregar data-stock="${p.stock}"
